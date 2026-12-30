@@ -1,0 +1,10 @@
+node_modules/
+.expo/
+dist/
+.env
+.env.local
+*.jks
+credentials.json
+Classroom/
+FinoraReklam.zip
+test-sonuclari.txt
